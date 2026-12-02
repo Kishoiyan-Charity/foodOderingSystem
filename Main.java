@@ -20,6 +20,7 @@ public class Main {
         RestaurantStaff chef = new RestaurantStaff("S001", "David Kamau", "david@restaurant.com", "Head Chef");
 
         customer.displayRole();
+        
         chef.displayRole();
 
         // 3. Browse menu and place an order (Question 21)
